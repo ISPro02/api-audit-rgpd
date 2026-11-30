@@ -1,0 +1,41 @@
+{
+  "name": "api-audit-rgpd",
+  "version": "1.0.0",
+  "description": "Commercial Micro-API for automated GDPR & EU AI Act compliance auditing, monetized via x402 protocol (0.25 USDC on Base)",
+  "main": "index.js",
+  "bin": {
+    "mcp-audit-rgpd": "./mcp-server.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-client.js",
+    "mcp": "node mcp-server.js"
+  },
+  "keywords": [
+    "rgpd",
+    "gdpr",
+    "eu-ai-act",
+    "compliance",
+    "audit",
+    "x402",
+    "usdc",
+    "base",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "author": "Développeur Senior Node.js",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "x402-express": "^1.2.0",
+    "zod": "^3.23.8"
+  }
+}
